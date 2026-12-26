@@ -33,3 +33,19 @@ data/processed/
 Thumbs.db
 .vscode/
 .idea/
+
+# Generated datasets
+data/processed/
+
+# Generated model and preprocessing artifacts
+artifacts/*.joblib
+artifacts/*.pkl
+artifacts/*.keras
+artifacts/*.h5
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
